@@ -1,0 +1,14 @@
+/* Kustomisasi tambahan untuk font */
+body {
+    font-family:'Poppins', sans-serif;
+}
+
+/* Utility untuk aspek rasio gambar */
+.aspect-video {
+    aspect-ratio: 16 / 9;
+}
+
+/* Tambahan opsional: smooth hover efek */
+img {
+    transition: transform 0.5s ease;
+}

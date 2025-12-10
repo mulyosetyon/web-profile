@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Mulyo Setyo Nugroho</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-something" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- CDN Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body class="bg-white text-gray-900 antialiased">
+
+    <!-- HEADER -->
+    <header class="fixed w-full z-50 bg-white/90 backdrop-blur-sm shadow-sm border-b border-gray-200 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex justify-start lg:w-0 lg:flex-1">
+                    <a href="#home" class="text-xl font-bold text-gray-900 bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-teal-500">
+                        Mulyo Setyo N.
+                    </a>
+                </div>
+
+                <div class="-mr-2 -my-2 md:hidden">
+                    <button type="button" id="mobile-menu-button" class="bg-white rounded-md p-2 inline-flex items-center justify-center text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500">
+                        <span class="sr-only">Open menu</span>
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">Home</a>
+                    <a href="#about" class="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">About</a>
+                    <a href="#skills" class="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">Skills</a>
+                    <a href="#study" class="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">Study</a>
+                    <a href="#projects" class="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">Projects</a>
+                    <a href="#contact" class="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">Contact</a>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="absolute top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden hidden" id="mobile-menu">
+            <div class="rounded-lg shadow-lg ring-1 ring-black ring-opacity-5 bg-white divide-y-2 divide-gray-50">
+                <div class="pt-5 pb-6 px-5">
+                    <div class="flex items-center justify-between">
+                        <div class="text-xl font-bold text-gray-900">Menu</div>
+                        <div class="-mr-2">
+                            <button type="button" id="mobile-menu-close" class="bg-white rounded-md p-2 inline-flex items-center justify-center text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500">
+                                <span class="sr-only">Close menu</span>
+                                <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <nav class="grid gap-y-8">
+                            <a href="#home" class="-m-3 p-3 flex items-center rounded-md hover:bg-gray-50 text-base font-medium text-gray-900">Home</a>
+                            <a href="#about" class="-m-3 p-3 flex items-center rounded-md hover:bg-gray-50 text-base font-medium text-gray-900">About</a>
+                            <a href="#skills" class="-m-3 p-3 flex items-center rounded-md hover:bg-gray-50 text-base font-medium text-gray-900">Skills</a>
+                            <a href="#projects" class="-m-3 p-3 flex items-center rounded-md hover:bg-gray-50 text-base font-medium text-gray-900">Projects</a>
+                            <a href="#contact" class="-m-3 p-3 flex items-center rounded-md hover:bg-gray-50 text-base font-medium text-gray-900">Contact</a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home, About, Skills, Projects, Contact Sections -->
+            <section id="home" class="pt-28 sm:pt-32 md:pt-40 lg:pt-48 pb-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+            <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-10">
+                <!-- Kiri: Text & Tombol -->
+                <div class="flex-1 text-left">
+                    <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">Halo, nama saya</h2>
+                    <h1 class="mt-2 text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900">
+                        Mulyo Setyo Nugroho
+                    </h1>
+                    <p class="mt-4 text-xl text-gray-600 font-medium">
+                        Software Delevoper
+                    </p>
+                    <p class="mt-4 text-lg text-gray-500 max-w-2xl">
+                        Solusi digital yang cerdas dan menawan, mengubah ide menjadi pengalaman nyata.
+                    </p>
+                    
+                    <!-- Tombol -->
+                    <div class="mt-8 flex flex-col sm:flex-row justify-start gap-4">
+                        <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-colors">
+                            Hubungi Saya
+                        </a>
+                        <a href="#projects" class="inline-flex items-center justify-center px-6 py-3 border border-gray-300 text-base font-medium rounded-md shadow-sm text-gray-700 bg-white hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-colors">
+                            Download CV
+                        </a>
+                    </div>
+
+                    <!-- Sosial Media -->
+                    <div class="mt-8 flex justify-start space-x-6">
+                        <a href="https://github.com/mulyosetyon" class="text-gray-500 hover:text-gray-900 transition-colors" target="_blank">
+                            <span class="sr-only">GitHub</span>
+                            <i class="fab fa-github text-3xl"></i>
+                        </a>
+                        <a href="https://gitlab.com/mulyosetyon" class="text-gray-500 hover:text-orange-600 transition-colors" target="_blank">
+                            <span class="sr-only">GitLab</span>
+                            <i class="fab fa-gitlab text-3xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-blue-600 transition-colors" target="_blank">
+                            <span class="sr-only">LinkedIn</span>
+                            <i class="fab fa-linkedin text-3xl"></i>
+                        </a>
+                        <a href="https://instagram.com/mulyosetyon" class="text-gray-500 hover:text-pink-600 transition-colors" target="_blank">
+                            <span class="sr-only">Instagram</span>
+                            <i class="fab fa-instagram text-3xl"></i>
+                        </a>
+                        <a href="https://wa.me/6281229950446" class="text-gray-500 hover:text-green-600 transition-colors" target="_blank">
+                            <span class="sr-only">WhatsApp</span>
+                            <i class="fab fa-whatsapp text-3xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kanan: Foto Profil Modern -->
+                <div class="flex-1 flex justify-center md:justify-end">
+                    <div class="relative group w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
+                        <!-- Layer luar: ring gradient -->
+                        <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-blue-400 to-purple-500 p-1 animate-pulse"></div>
+
+                        <!-- Layer tengah: border putih -->
+                        <div class="absolute inset-1 rounded-full bg-white"></div>
+
+                        <!-- Layer dalam: foto -->
+                        <div class="relative w-full h-full rounded-full overflow-hidden shadow-2xl transform transition-transform duration-500 group-hover:scale-105">
+                            <img src="img/profile.JPG" 
+                                alt="Foto Profil Mulyo Setyo Nugroho" 
+                                class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Optional: shadow/glow -->
+                        <div class="absolute inset-0 rounded-full shadow-lg opacity-50"></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+  
+
+            <section id="about" class="py-16 bg-gray-50">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                            About Me
+                        </h2>
+                        <div class="mt-2 h-1 w-20 bg-blue-600 mx-auto rounded"></div>
+                    </div>
+
+                    <div class="flex flex-col md:flex-row items-center gap-12">
+                        <div class="flex-1 hidden md:block">
+                            <img src="img/about-me.JPG" alt="Laptop and code" class="rounded-lg shadow-md object-cover h-96 w-full">
+                        </div>
+
+                        <div class="flex-1">
+                            <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                                Halo! Saya <span class="font-semibold text-blue-700">Mulyo Setyo Nugroho</span>. Saya adalah lulusan Teknik Informatika Universitas Muhammadiyah Purwokerto dengan ketertarikan kuat pada pengembangan aplikasi, pengolahan data, dan manajemen database.
+                            </p>
+                            <p class="text-lg text-gray-700 leading-relaxed mb-8">
+                                Memiliki kemampuan analitis yang baik,berorientasi pada ketelitian, serta dapat bekerja secara mandiri maupun bersama tim. Siap memberikan kontribusi dan berkembang di lingkungan kerja.
+                            </p>
+                            <a href="#contact" class="inline-flex items-center font-medium text-blue-600 hover:text-blue-500 transition-colors">
+                                Ayo berdiskusi
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+          <section id="skills" class="py-20 bg-white">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center mb-16">
+                        <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                            Skills & Tools
+                        </h2>
+                        <div class="mt-2 h-1 w-20 bg-blue-600 mx-auto rounded"></div>
+                        <p class="mt-4 text-lg text-gray-600">Teknologi yang saya kuasai dan alat yang saya gunakan.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-16">
+                        
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                                <span class="w-2 h-8 bg-blue-600 rounded mr-3"></span>
+                                Software Development
+                            </h3>
+                            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+                            <!-- HTML -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-orange-400 hover:shadow-md transition-all duration-300">
+                                <i class="fab fa-html5 text-orange-600 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">HTML</span>
+                            </div>
+
+                            <!-- CSS -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-blue-400 hover:shadow-md transition-all duration-300">
+                                <i class="fab fa-css3-alt text-blue-600 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">CSS</span>
+                            </div>
+
+                            <!-- JavaScript -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-yellow-400 hover:shadow-md transition-all duration-300">
+                                <i class="fab fa-js text-yellow-500 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">JavaScript</span>
+                            </div>
+
+                            <!-- PHP -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-blue-400 hover:shadow-md transition-all duration-300">
+                                <i class="fab fa-php text-blue-600 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">PHP</span>
+                            </div>
+
+                            <!-- MySQL -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-blue-400 hover:shadow-md transition-all duration-300">
+                                <i class="fas fa-database text-blue-500 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">MySQL</span>
+                            </div>
+
+                            <!-- CodeIgniter -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-red-500 hover:shadow-md transition-all duration-300">
+                                <i class="fas fa-fire text-red-500 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">CodeIgniter</span>
+                            </div>
+
+                            <!-- Laravel -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-red-600 hover:shadow-md transition-all duration-300">
+                                <i class="fab fa-laravel text-red-600 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">Laravel</span>
+                            </div>
+
+                            <!-- Bootstrap -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-purple-500 hover:shadow-md transition-all duration-300">
+                                <i class="fab fa-bootstrap text-purple-600 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">Bootstrap</span>
+                            </div>
+                        </div>
+
+                        </div>
+
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                                <span class="w-2 h-8 bg-purple-600 rounded mr-3"></span>
+                                Tools
+                            </h3>
+                            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+                            <!-- VS Code -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-blue-500 hover:shadow-md transition-all duration-300">
+                               <i class="devicon-visualstudio-plain colored text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">VS Code</span>
+                            </div>
+
+                            <!-- XAMPP -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-orange-500 hover:shadow-md transition-all duration-300">
+                                <i class="fas fa-server text-orange-500 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">XAMPP</span>
+                            </div>
+
+                            <!-- MySQL Workbench -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-blue-500 hover:shadow-md transition-all duration-300">
+                                <i class="devicon-mysql-plain colored text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">MySQL Workbench</span>
+                            </div>
+
+                            <!-- GitHub -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-gray-800 hover:shadow-md transition-all duration-300">
+                                <i class="fab fa-github text-gray-800 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">GitHub</span>
+                            </div>
+
+                            <!-- GitLab -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-orange-500 hover:shadow-md transition-all duration-300">
+                                <i class="fab fa-gitlab text-orange-600 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">GitLab</span>
+                            </div>
+
+                            <!-- Draw.io -->
+                            <div class="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-purple-500 hover:shadow-md transition-all duration-300">
+                                <i class="fas fa-project-diagram text-purple-500 text-4xl mb-2"></i>
+                                <span class="text-sm font-semibold text-gray-700">Draw.io</span>
+                            </div>
+                        </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </section>  
+            <!-- Section Study & Pelatihan -->
+            <section id="study" class="py-16 bg-gray-50">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Header -->
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">Study</h2>
+                        <div class="mt-2 h-1 w-20 bg-blue-600 mx-auto rounded"></div>
+                        <p class="mt-4 text-lg text-gray-600">Berikut Studi dan pelatihan yang telah saya ikuti.</p>
+                    </div>
+
+                    <!-- Modern Centered List -->
+                    <div class="d-flex flex-column flex-md-row justify-content-center align-items-stretch gap-5">
+                        <!-- Item 1 -->
+                        <div class="text-center shadow-sm p-4 rounded-3 flex-fill" style="min-width:250px; max-width:300px; min-height:200px;">
+                            <i class="fas fa-university fa-3x text-primary mb-3"></i>
+                            <h5 class="fw-bold mb-1">S1 Teknik Informatika</h5>
+                            <p class="text-muted mb-0">Universitas Muhammadiyah Purwokerto</p>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="text-center shadow-sm p-4 rounded-3 flex-fill" style="min-width:250px; max-width:300px; min-height:200px;">
+                            <i class="devicon-laravel-plain colored fa-3x mb-3"></i>
+                            <h5 class="fw-bold mb-1">Laravel Web Developer</h5>
+                            <p class="text-muted mb-0">Bootcamp Sanbercode</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <section id="projects" class="py-16 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Header -->
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                        Projects
+                    </h2>
+                    <div class="mt-2 h-1 w-20 bg-blue-600 mx-auto rounded"></div>
+                    <p class="mt-4 text-lg text-gray-600">Berikut adalah beberapa proyek yang telah saya kerjakan.</p>
+                </div>
+
+                <!-- Grid Projects -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Project 1 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                        <div class="relative aspect-video w-full overflow-hidden group">
+                            <img src="img/inventory-web-laravel.jpg" 
+                                alt="Project 1 Screenshot" 
+                                class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Web Invertory Laravel</h3>
+                            <p class="text-gray-600 mb-4 line-clamp-3">
+                               Website ini dibuat untuk manajemen inventory sebagai proyek akhir Bootcamp Sanbercode Batch 71.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 text-xs font-medium bg-teal-100 text-teal-800 rounded-full">PHP</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-blue-100 text-blue-800 rounded-full">Bootstrap</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-teal-100 text-teal-800 rounded-full">HTML</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-blue-100 text-teal-800 rounded-full">JS</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-yellow-100 text-teal-800 rounded-full">Laravel</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-red-100 text-blue-800 rounded-full">MySQL</span>
+                            </div>
+                            <div class="flex space-x-4">
+                                <a href="https://gitlab.com/mulyosetyon/im-sanbercode-laravel-web-dev/-/tree/5f11ea6f5a6475c6123a683e6dcf104271f0cea6/inventoryapp_mulyosetyonugroho" target="_blank" class="flex items-center text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">
+                                    <i class="fas fa-code mr-1"></i> Code
+                                </a>
+                                <a href="#" class="flex items-center text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">
+                                    <i class="fas fa-external-link-alt mr-1"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                        <div class="relative aspect-video w-full overflow-hidden group">
+                            <img src="img/web-travel-agent.jpg" 
+                                alt="Project 2 Screenshot" 
+                                class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Web Travel Angent</h3>
+                            <p class="text-gray-600 mb-4 line-clamp-3">
+                              Website untuk mencari dan memesan paket perjalanan, proyek akhir Bootcamp RevoU.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 text-xs font-medium bg-gray-100 text-gray-800 rounded-full">HTML</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-yellow-100 text-yellow-800 rounded-full">JavaScript</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-gray-100 text-gray-800 rounded-full">CSS</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-gray-100 text-gray-800 rounded-full">Bootstrap</span>
+                            </div>
+                            <div class="flex space-x-4">
+                                <a href="https://github.com/revou-fundamental-course/17-feb-25-mulyosetyon" target="_blank" class="flex items-center text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">
+                                    <i class="fas fa-code mr-1"></i> Code
+                                </a>
+                                <a href="#" class="flex items-center text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">
+                                    <i class="fas fa-external-link-alt mr-1"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                        <div class="relative aspect-video w-full overflow-hidden group">
+                            <img src="img/web-invetory-tb.jpeg" 
+                                alt="Project 3 Screenshot" 
+                                class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Sistem Invertory Toko Banguanan</h3>
+                            <p class="text-gray-600 mb-4 line-clamp-3">
+                                Sistem inventory lengkap untuk pengelolaan toko bangunan, dikembangkan sebagai proyek skripsi.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 text-xs font-medium bg-green-100 text-green-800 rounded-full">HTML</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-blue-100 text-blue-800 rounded-full">PHP</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-green-100 text-blue-800 rounded-full">JS</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-blue-100 text-blue-800 rounded-full">MySQL</span>
+                                <span class="px-3 py-1 text-xs font-medium bg-yellow-100 text-blue-800 rounded-full">CI</span>
+                            </div>
+                            <div class="flex space-x-4">
+                                <a href="#" class="flex items-center text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">
+                                    <i class="fas fa-code mr-1"></i> Code
+                                </a>
+                                <a href="#" class="flex items-center text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors">
+                                    <i class="fas fa-external-link-alt mr-1"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header -->
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900">
+                    Contact Me
+                </h2>
+                <div class="mt-2 h-1 w-20 bg-blue-600 mx-auto rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+                <!-- Info Kontak & Pendidikan -->
+                <div class="space-y-10">
+                    <h3 class="text-2xl font-bold text-gray-800">
+                        Let's Work Together! 🤝
+                    </h3>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Saya antusias untuk mendengarkan visi Anda, membahas ide-ide inovatif, dan menjajaki bagaimana keahlian saya dapat berkontribusi pada kesuksesan proyek Anda.
+                    </p>
+
+                    <!-- Kontak -->
+                    <div class="space-y-4 pt-4">
+                        <div class="flex items-center text-gray-700">
+                            <i class="fas fa-envelope text-xl text-blue-500 mr-4"></i>
+                            <span class="text-gray-600 font-medium">mulyosetyonugroho99@gmail.com</span>
+                        </div>
+                        <div class="flex items-center text-gray-700">
+                            <i class="fas fa-phone-alt text-xl text-blue-500 mr-4"></i>
+                            <span class="text-gray-600 font-medium">+62 812-2995-0446</span>
+                        </div>
+                        <div class="flex items-center text-gray-700">
+                            <i class="fas fa-map-marker-alt text-xl text-blue-500 mr-4"></i>
+                            <span class="text-gray-600 font-medium">Pekalongan, Indonesia</span>
+                        </div>
+                    </div>
+
+                    
+                </div>
+
+                <!-- Kontak via WhatsApp (lebih kecil) -->
+                <div class="bg-white rounded-2xl shadow-xl p-8 max-w-md w-full text-center">
+                  <h1 class="text-2xl font-semibold text-gray-700 mb-4">
+                      Hubungi Saya Melalui WhatsApp
+                  </h1>
+                  <p class="text-gray-500 mb-6">
+                      Klik tombol di bawah ini untuk mengirim pesan cepat.
+                  </p>
+                  
+                  <a 
+                      href="https://wa.me/6281229950446"
+                      target="_blank"
+                      class="inline-flex items-center justify-center 
+                          px-8 py-4 
+                          text-lg font-bold rounded-full 
+                          shadow-xl text-white 
+                          bg-green-600 hover:bg-green-700 
+                          focus:outline-none focus:ring-4 focus:ring-green-300 
+                          transition duration-300 ease-in-out 
+                          transform hover:scale-105 hover:shadow-2xl"
+                  >
+                      <svg class="w-6 h-6 mr-2" fill="white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M2 4a2 2 0 012-2h16a2 2 0 012 2v16l-4-4H4a2 2 0 01-2-2V4z"/>
+                      </svg>
+                      Klik di Sini
+                  </a>
+
+                  <p class="text-gray-400 mt-4 text-sm">
+                      (Akan membuka aplikasi WhatsApp)
+                  </p>
+              </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Salin semua section dari kode sebelumnya tanpa mengubah -->
+    </main>
+    <footer class="bg-gray-100 py-8 border-t border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500">
+            <p>© 2025 Mulyo Setyo Nugroho</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
